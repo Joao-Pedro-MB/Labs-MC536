@@ -1,0 +1,36 @@
+[project]
+name = "labs-mc536"
+version = "2.0.0"
+description = "UNICAMP MC536 (Databases) labs: data APIs, logical models, SQL on NHANES, hierarchies, Cypher and knowledge graphs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [{ name = "João Pedro de Moraes Bonucci" }]
+dependencies = [
+    "duckdb>=1.4",
+    "pandas>=2.3",
+    "requests>=2.32",
+    "networkx>=3.5",
+    "matplotlib>=3.10",
+    "rdflib>=7.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4",
+    "ruff>=0.13",
+    "nbformat>=5.10",
+    "nbclient>=0.10",
+    "ipykernel>=6.30",
+    "jupyterlab>=4.4",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+extend-include = ["*.ipynb"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -3,15 +3,18 @@
 Estrutura de pastas:
 
 ~~~
-├── README.md  <- arquivo apresentando a tarefa
+├── README.md        <- arquivo apresentando a tarefa
 │
-├── data      <- arquivos CSV extraídos do NHANES
+├── ../data/nhanes   <- arquivos CSV extraídos do NHANES (compartilhados)
 │
-└── notebook   <- arquivos do notebook
+└── notebook         <- arquivos do notebook
 ~~~
 
 # Aluno
 * `218733`: `Joao Pedro de Moraes Bonucci`
 
-## Tarefa sobre Consultas SQL no NHANES
+## Tarefa sobre Consultas SQL no NHANES e Taxonomia
+
 > [link para o notebook](notebook/lab04-nhanes.ipynb)
+>
+> [dados NHANES compartilhados](../data/nhanes/README.md)
